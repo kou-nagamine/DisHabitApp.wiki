@@ -1,2 +1,2 @@
 Welcome to the DisHabitApp wiki!  
-[詳細設計](/kou-nagamine/DisHabitApp/wiki/詳細設計TOP)
+各機能の実装について：[詳細設計TOP](/kou-nagamine/DisHabitApp/wiki/詳細設計TOP)
